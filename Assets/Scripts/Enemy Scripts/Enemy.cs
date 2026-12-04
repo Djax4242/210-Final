@@ -17,8 +17,6 @@ public class Enemy : MonoBehaviour
         _playerTransform = GameObject.FindGameObjectWithTag("Player").transform;
         _enemyHealth = startingHealth;
     }
-    
-    //a
 
     private void Update()
     {

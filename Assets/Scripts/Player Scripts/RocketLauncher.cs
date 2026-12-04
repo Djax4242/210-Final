@@ -21,8 +21,7 @@ public class RocketLauncher : MonoBehaviour
     [SerializeField] private ParticleSystem reloadVFX;
     private PlayerInput playerInput;
     private bool canFireRocket = true;
-    [SerializeField] private PlayerAudio playerAudio;
-    
+
     
 
     private void Awake()
@@ -37,8 +36,6 @@ public class RocketLauncher : MonoBehaviour
            Instantiate(rocketPrefab, rocketSpawnPoint.position, rocketSpawnPoint.rotation);
            StartCoroutine(RocketCooldown());
            wandAnimator.SetTrigger(ShootTrigger);
-           
-           playerAudio.PlayShootAudio();
         }
     }
 
